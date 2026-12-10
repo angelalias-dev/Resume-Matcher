@@ -4,6 +4,12 @@ JobMatch compares a resume with a job description. It shows which skills match, 
 
 ![JobMatch results for a fictional sample resume](jobmatch-demo.png)
 
+## 🚀 Live Demo
+
+Try the application here:
+
+[JobMatch – Live Application](https://jobmatch-resume-analyzer.streamlit.app/)
+
 ## Features
 
 - **Match score** based on skill coverage and wording similarity
