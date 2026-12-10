@@ -2,7 +2,7 @@
 
 JobMatch compares a resume with a job description. It shows which skills match, which are missing, and which listed skills are not mentioned in any project or experience.
 
-![JobMatch results for a fictional sample resume](screenshot.png)
+![JobMatch results for a fictional sample resume](jobmatch-demo.png)
 
 ## Features
 
